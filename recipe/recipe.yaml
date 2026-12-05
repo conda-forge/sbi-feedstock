@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.27.0"
+  version: "0.28.0"
   python_min: "3.10"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sbi/sbi-${{ version }}.tar.gz
-  sha256: 3e59c832d37612bcd308c24207706e7f47250e7471fd15609f08f91e31b0f17c
+  sha256: ba24b6d4910a90c4b09b77a2ac1633509c7926b35d1eeb5e8342d0ec60bd2aa5
 
 build:
   number: 0
