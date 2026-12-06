@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/s/sbi/sbi-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/s/sbi/sbi-${{ version }}.tar.gz
   sha256: ba24b6d4910a90c4b09b77a2ac1633509c7926b35d1eeb5e8342d0ec60bd2aa5
 
 build:
